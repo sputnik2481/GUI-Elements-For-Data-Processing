@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1076</width>
+    <height>834</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>0</y>
+      <width>1061</width>
+      <height>801</height>
+     </rect>
+    </property>
+    <widget class="QWidget" name="page">
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>10</y>
+        <width>681</width>
+        <height>81</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 30pt &quot;Yu Gothic&quot;;
+color:#b360e6</string>
+      </property>
+      <property name="text">
+       <string>DEMO ~ Drag and Drop Logic GUI</string>
+      </property>
+     </widget>
+     <widget class="QTreeWidget" name="treeWidget_log">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>440</y>
+        <width>301</width>
+        <height>91</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragOnly</enum>
+      </property>
+      <column>
+       <property name="text">
+        <string>Logical Operators</string>
+       </property>
+      </column>
+      <item>
+       <property name="text">
+        <string>AND</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>OR</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QTreeWidget" name="treeWidget_math_op">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>290</y>
+        <width>201</width>
+        <height>181</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragOnly</enum>
+      </property>
+      <column>
+       <property name="text">
+        <string>Mathematical Operators</string>
+       </property>
+      </column>
+      <item>
+       <property name="text">
+        <string>==</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>&lt;</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>&gt;</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>≤</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>≥</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>=!</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QTreeWidget" name="treeWidget_main_cat">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>90</y>
+        <width>201</width>
+        <height>181</height>
+       </rect>
+      </property>
+      <property name="acceptDrops">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragOnly</enum>
+      </property>
+      <property name="defaultDropAction">
+       <enum>Qt::DropAction::MoveAction</enum>
+      </property>
+      <property name="supportedDragActions">
+       <set>Qt::DropAction::CopyAction</set>
+      </property>
+      <column>
+       <property name="text">
+        <string>Main Category</string>
+       </property>
+      </column>
+      <item>
+       <property name="text">
+        <string>Test Catagory 1</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Test Catagory 2</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Test Catagory 3</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QTreeWidget" name="treeWidget_subcat">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>490</y>
+        <width>201</width>
+        <height>181</height>
+       </rect>
+      </property>
+      <property name="acceptDrops">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragOnly</enum>
+      </property>
+      <property name="defaultDropAction">
+       <enum>Qt::DropAction::CopyAction</enum>
+      </property>
+      <property name="supportedDragActions">
+       <set>Qt::DropAction::CopyAction|Qt::DropAction::LinkAction|Qt::DropAction::MoveAction|Qt::DropAction::TargetMoveAction</set>
+      </property>
+      <column>
+       <property name="text">
+        <string>Subcatagory</string>
+       </property>
+      </column>
+      <item>
+       <property name="text">
+        <string>Test Subcatagory 1</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Test Subcatagory 2</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Test Subcatagory 3</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QTableWidget" name="tableWidget">
+      <property name="geometry">
+       <rect>
+        <x>580</x>
+        <y>90</y>
+        <width>471</width>
+        <height>651</height>
+       </rect>
+      </property>
+      <property name="acceptDrops">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="listWidget_condition">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>680</y>
+        <width>291</width>
+        <height>111</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragDrop</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="addConButton">
+      <property name="geometry">
+       <rect>
+        <x>330</x>
+        <y>680</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Add Condition</string>
+      </property>
+     </widget>
+     <widget class="QTreeWidget" name="treeWidget_log_op">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>90</y>
+        <width>301</width>
+        <height>341</height>
+       </rect>
+      </property>
+      <property name="acceptDrops">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="dragEnabled">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropOverwriteMode">
+       <bool>true</bool>
+      </property>
+      <property name="dragDropMode">
+       <enum>QAbstractItemView::DragDropMode::DragDrop</enum>
+      </property>
+      <property name="keyboardSearchFlags">
+       <set>Qt::MatchFlag::MatchExactly</set>
+      </property>
+      <property name="supportedDragActions">
+       <set>Qt::DropAction::TargetMoveAction</set>
+      </property>
+      <column>
+       <property name="text">
+        <string>Add Logical Operators then Conditions!</string>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="pushButton_2">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>560</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Show Data</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="deleteButton_tree">
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>560</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Delete</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="deleteButton_list">
+      <property name="geometry">
+       <rect>
+        <x>330</x>
+        <y>750</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Delete</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_5">
+      <property name="geometry">
+       <rect>
+        <x>630</x>
+        <y>750</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Download</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_6">
+      <property name="geometry">
+       <rect>
+        <x>880</x>
+        <y>750</y>
+        <width>121</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 12pt &quot;Yu Gothic&quot;;
+color: #c2a2e8</string>
+      </property>
+      <property name="text">
+       <string>Back</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="drag_prevent">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>120</y>
+        <width>301</width>
+        <height>311</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="drag_prevent_2">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>680</y>
+        <width>291</width>
+        <height>111</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_2"/>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>treeWidget_subcat</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>580</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>400</x>
+     <y>275</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_math_op</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>380</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>400</x>
+     <y>275</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_main_cat</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>180</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>400</x>
+     <y>275</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_log</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>400</x>
+     <y>485</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>400</x>
+     <y>275</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_log</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent_2</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>400</x>
+     <y>485</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>165</x>
+     <y>735</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_math_op</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent_2</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>380</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>165</x>
+     <y>735</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_main_cat</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent_2</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>180</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>165</x>
+     <y>735</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>treeWidget_subcat</sender>
+   <signal>itemEntered(QTreeWidgetItem*,int)</signal>
+   <receiver>drag_prevent_2</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>120</x>
+     <y>580</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>165</x>
+     <y>735</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
